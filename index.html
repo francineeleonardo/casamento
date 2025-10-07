@@ -35,6 +35,22 @@
     .section-spacing {
       padding: 6rem 1rem;
     }
+
+    /* Estilos da Capa Responsiva */
+    #home {
+      /* Nova imagem de capa */
+      background-image: url('https://i.imgur.com/JnkEgBP.jpeg');
+      background-size: cover;
+      /* Ajuste para 25% para focar no rosto em qualquer tela, garantindo que o topo da imagem seja cortado. */
+      background-position: center 25%; 
+    }
+
+    @media (min-width: 768px) { /* A partir de tablets/PC */
+      #home {
+        /* Mantendo o foco em 25% para telas largas também */
+        background-position: center 25%;
+      }
+    }
   </style>
 </head>
 <body class="bg-gray-50 text-gray-800">
@@ -50,11 +66,11 @@
   </header>
 
   <!-- Seção Principal (Home) -->
-  <div id="home" class="relative min-h-screen flex flex-col justify-end items-start p-8 bg-cover bg-center" style="background-image: url('https://imgur.com/iFSV95S.jpeg');">
+  <div id="home" class="relative min-h-screen flex flex-col justify-end items-start p-8 bg-cover">
     <div class="absolute inset-0 bg-black opacity-40"></div>
-    <div class="relative z-10 text-white">
+    <div class="relative z-10 text-white pb-10">
       <h1 class="font-title text-6xl md:text-8xl mb-4" style="color: var(--color-white);">Francine & Leonardo</h1>
-      <p class="text-2xl md:text-3xl font-bold mb-2">27 de dezembro de 2025</p>
+      <p class="2xl md:text-3xl font-bold mb-2">27 de dezembro de 2025</p>
     </div>
   </div>
 
@@ -142,12 +158,18 @@
     <div class="max-w-4xl mx-auto text-center">
       <h2 class="font-title text-5xl mb-6" style="color: var(--color-primary);">Galeria</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-        <img src="https://imgur.com/5CvoC8S.jpeg" alt="Foto do casal 1" class="w-full h-auto rounded-lg shadow-md">
-        <img src="https://imgur.com/wVDAZwT.jpeg" alt="Foto do casal 2" class="w-full h-auto rounded-lg shadow-md">
-        <img src="https://imgur.com/3yv7HLm.jpeg" alt="Foto do casal 3" class="w-full h-auto rounded-lg shadow-md">
-        <img src="https://imgur.com/WbTcwig.jpeg" alt="Foto do casal 4" class="w-full h-auto rounded-lg shadow-md">
-        <img src="https://imgur.com/d3Y66Fg.jpeg" alt="Foto do casal 5" class="w-full h-auto rounded-lg shadow-md">
-        <img src="https://imgur.com/TYIVbCw.jpeg" alt="Foto do casal 6" class="w-full h-auto rounded-lg shadow-md">
+        <!-- Imagens com swap: Foto 3 (AtHoki0) foi para o lugar da Foto 1 (T02jtMo) -->
+        <img src="https://i.imgur.com/AtHoki0.jpeg" alt="Foto do casal 3 (trocada)" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/7OjmRa7.jpeg" alt="Foto do casal 2" class="w-full h-auto rounded-lg shadow-md">
+        <!-- Imagens com swap: Foto 1 (T02jtMo) foi para o lugar da Foto 3 (AtHoki0) -->
+        <img src="https://i.imgur.com/T02jtMo.jpeg" alt="Foto do casal 1 (trocada)" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/ldK0fhc.jpeg" alt="Foto do casal 4" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/7VftXja.jpeg" alt="Foto do casal 5" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/XwEKotr.jpeg" alt="Foto do casal 6" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/PxJg6wx.jpeg" alt="Foto do casal 7" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/aivbRJ2.jpeg" alt="Foto do casal 8" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/hFidbxI.jpeg" alt="Foto do casal 9" class="w-full h-auto rounded-lg shadow-md">
+        <img src="https://i.imgur.com/20XAzqv.jpeg" alt="Foto do casal 10" class="w-full h-auto rounded-lg shadow-md">
       </div>
     </div>
   </div>
@@ -170,15 +192,17 @@
   <div id="rsvp" class="section-spacing">
     <div class="max-w-4xl mx-auto text-center">
       <h2 class="font-title text-5xl mb-6" style="color: var(--color-primary);">Confirme a sua presença</h2>
-      <p class="text-lg leading-relaxed text-gray-700 mb-6">Por favor, confirme a sua presença até o dia xx de xxxxxxx de 2025. Agradecemos a sua compreensão!</p>
-      <a href="https://api.whatsapp.com/send/?phone=5566992064269&text&type=phone_number&app_absent=0" target="_blank" class="w-full md:w-auto text-center px-8 py-4 rounded-lg shadow-md font-bold text-xl transition duration-300" style="background-color: var(--color-secondary); color: var(--color-white);">Confirmar agora</a>
+      <p class="text-lg leading-relaxed text-gray-700 mb-6">Por favor, confirme a sua presença até o dia 10 de novembro de 2025. Agradecemos a sua compreensão!</p>
+      <!-- NOVO LINK DO WHATSAPP -->
+      <a href="https://wa.me/5566992064269?text=Ol%C3%A1.%20Tudo%20bem%3F%20Confirmo%20minha%20presen%C3%A7a%20no%20casamento%20da%20Francine%20e%20do%20Leonardo." target="_blank" class="w-full md:w-auto text-center px-8 py-4 rounded-lg shadow-md font-bold text-xl transition duration-300" style="background-color: var(--color-secondary); color: var(--color-white);">Confirmar agora</a>
     </div>
   </div>
   
   <!-- Rodapé -->
   <footer class="bg-gray-800 text-white text-center py-6 px-4">
     <p class="font-title text-3xl" style="color: var(--color-white);">Francine & Leonardo</p>
-    <p class="text-sm mt-2">© 2024 Todos os direitos reservados.</p>
+    <!-- Alterado de 2024 para 2025 -->
+    <p class="text-sm mt-2">© 2025 Todos os direitos reservados.</p>
   </footer>
 
   <script>
